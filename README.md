@@ -24,6 +24,13 @@ Multimodal imaging is a powerful tool used for many tissue characterizations as 
 
 ## Key findings of the paper
 
+* **IMIRs achieved near-perfect registration on aerial imagery**, reaching 99.8% registration success with SIFT and 99.1% with α-AMD.
+
+* **IMIRs substantially improved intensity-based registration on cytological images**, outperforming the current state of the art method by 19.7 percentage points on the cytological dataset and by 7.3 percentage points on aerial dataset.
+
+* **IMIRs were more data-efficient than the current SotA in few-shot experiments**, degrading less as the number of training pairs decreased and remaining effective - even when trained with a single paired image.
+
+
 ## Datasets
 We used the following publicly available dataset:
 * Multimodal Biomedical Dataset for Evaluating Registration Methods: https://zenodo.org/record/3874362
