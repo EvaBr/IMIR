@@ -21,6 +21,7 @@ Multimodal imaging is a powerful tool used for many tissue characterizations as 
 </p>
 
 ## How does it work?
+IMIRs use a two-stream, group-equivariant ResNet to process images from two different modalities and generate corresponding, single-channel image-like representations. The network is trained on paired image patches without transformation labels or explicit registration supervision. Its loss combines representation similarity, mutual information, cross-modal gradient alignment, and distribution matching to encourage shared structure, preserve fine details, and prevent feature collapse. After training, the modality-specific images are transformed into visually consistent IMIRs, reducing multimodal registration to a standard monomodal registration problem. These representations can then be registered using established methods such as SIFT or α-AMD, without requiring an initial alignment during inference.
 
 ## Key findings of the paper
 
