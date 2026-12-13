@@ -11,7 +11,7 @@ Representation learning addresses these differences by mapping each modality to 
 - [Datasets](#datasets)
 - [Creation of IMIR](#creation-of-cbir)
 - [Scripts](#scripts)
-- [Citation](#citation)
+
 
 
 ## Introduction
@@ -33,5 +33,4 @@ We used the following publicly available dataset:
 
 ## Scripts
 
-## Citation
 
