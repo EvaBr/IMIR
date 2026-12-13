@@ -8,8 +8,8 @@ IMIRs (Intermodal Image Representations) are shared, image-like representations 
 - [How does it work?](#how-does-it-work)
 - [Key findings of the paper](#key-findings-of-the-paper)
 - [Datasets](#datasets)
-- [Creation of IMIR](#creation-of-cbir)
-- [Scripts](#scripts)
+- [Reproduction of the results](#creation-of-cbir)
+
 
 
 
@@ -63,6 +63,5 @@ Requirements are in the requirements.txt file
 ### 4) Registration
 
 
-## Scripts
 
 
