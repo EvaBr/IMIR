@@ -36,7 +36,32 @@ IMIRs use a two-stream, group-equivariant ResNet to process images from two diff
 We used the following publicly available dataset:
 * Multimodal Biomedical Dataset for Evaluating Registration Methods: https://zenodo.org/record/3874362
 
-## Creation of IMIR
+
+
+## Reproduction of the results
+The following section describes the steps required to reproduce the results.
+
+### 1) Requirements
+Requirements are in the requirements.txt file
+
+### 2) Training 
+#### 2.1) Histological Dataset
+
+
+#### 2.2) Cytological Dataset
+
+#### 2.3) Aerial Dataset
+
+### 3) Inference 
+#### 3.1) Histological Dataset
+
+
+#### 3.2) Cytological Dataset
+
+#### 3.3) Aerial Dataset
+
+### 4) Registration
+
 
 ## Scripts
 
